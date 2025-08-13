@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roleplay Chat System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background -->
+    <div class="background"></div>
+    
+    <!-- Connection Status -->
+    <div class="connection-status">
+        <div class="status-indicator" id="connectionStatus">
+            DESCONECTADO
+        </div>
+    </div>
+
+    <!-- User Info -->
+    <div class="user-info">
+        <div class="user-card" id="userCard">
+            <span class="role-badge" id="roleBadge">PLAYER</span>
+            <span class="username" id="username">Carregando...</span>
+        </div>
+        <div class="position" id="position">
+            X: 0.0 Y: 0.0
+        </div>
+    </div>
+
+    <!-- Messages Display -->
+    <div class="messages-container">
+        <div class="messages-list" id="messagesList">
+            <!-- Messages will be populated here -->
+        </div>
+    </div>
+
+    <!-- Console -->
+    <div class="console" id="console">
+        <div class="console-header">
+            <span>CONSOLE DE CHAT</span>
+            <div class="console-commands">
+                <span>/g - Global</span>
+                <span>/t - Local (50m)</span>
+            </div>
+        </div>
+        
+        <form class="console-input" id="messageForm">
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Digite sua mensagem... (/g para global, /t para local)"
+                class="input-field"
+            />
+            <button type="submit" class="send-button">
+                ENVIAR
+            </button>
+        </form>
+
+        <div class="console-help">
+            <div>Pressione T para abrir o console</div>
+            <div>ESC para fechar</div>
+        </div>
+    </div>
+
+    <!-- Instructions -->
+    <div class="instructions" id="instructions">
+        Pressione <kbd>T</kbd> para abrir o chat
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
